@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="relative bg-gray-900 text-white overflow-hidden min-h-[80vh] flex items-center">
+    <div class="absolute inset-0 opacity-40">
+        <!-- AI Generated Disaster Collage Background -->
+        <div class="absolute inset-0 bg-[url('{{ url_for('static', filename='images/hero.png') }}')] bg-cover bg-center bg-no-repeat"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-gray-900"></div>
+    </div>
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 relative z-10">
+        <div class="text-center" data-aos="fade-up">
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6">
+                Intelligent <span class="text-brand">Disaster Alert</span> System
+            </h1>
+            <p class="mt-4 max-w-2xl text-xl text-gray-300 mx-auto mb-10">
+                Real-time, personalized disaster notifications powered by AI. We filter out the noise so you only get the alerts that matter to your safety.
+            </p>
+            <div class="flex justify-center space-x-4">
+                <a href="{{ url_for('auth.register') }}" class="bg-brand text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-600 transition transform hover:scale-105 shadow-lg">
+                    Get Started
+                </a>
+                <a href="{{ url_for('main.dashboard') }}" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-gray-900 transition transform hover:scale-105">
+                    Live Alerts
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="py-20 bg-gray-50 dark:bg-gray-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16" data-aos="fade-up">
+            <h2 class="text-3xl font-bold text-gray-900 dark:text-white">Why Choose AlertSys?</h2>
+            <p class="mt-4 text-gray-600 dark:text-gray-400">Advanced features to keep you safe without overwhelming you.</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Feature 1 -->
+            <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="100">
+                <div class="w-14 h-14 bg-brand/20 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-brain text-brand text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">AI Fatigue Control</h3>
+                <p class="text-gray-600 dark:text-gray-400">Our intelligent system suppresses duplicate and low-priority alerts so you never experience alert fatigue.</p>
+            </div>
+            
+            <!-- Feature 2 -->
+            <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="200">
+                <div class="w-14 h-14 bg-warning/20 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-map-location-dot text-warning text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Hyper-Local Tracking</h3>
+                <p class="text-gray-600 dark:text-gray-400">Interactive Google Maps integration shows exactly where disasters are happening relative to your location.</p>
+            </div>
+            
+            <!-- Feature 3 -->
+            <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="300">
+                <div class="w-14 h-14 bg-safe/20 rounded-xl flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-sliders text-safe text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Personalized Settings</h3>
+                <p class="text-gray-600 dark:text-gray-400">Set custom radii, preferred disaster types, and quiet hours to tailor notifications strictly to your needs.</p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
