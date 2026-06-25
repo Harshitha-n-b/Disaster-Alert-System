@@ -25,9 +25,13 @@ Visualization:Chart.js
 Setup
 
 git clone https://github.com/Harshitha-n-b/Disaster-Alert-System.git
+
 cd Disaster-Alert-System
+
 pip install -r requirements.txt
+
 python app.py
+
 Configure the MySQL database and Google Maps API key before running the application.
 
 User Experience
